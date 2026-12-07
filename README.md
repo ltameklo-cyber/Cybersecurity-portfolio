@@ -24,11 +24,25 @@ Cybersecurity Projects
 
 I am developing independent hands-on projects to demonstrate practical cybersecurity skills.
 
-Planned Projects
+Portfolio Projects
 
-1. Security Log Analyzer
+### 1. Security Log Analyzer — Completed
 
-Analyze synthetic security logs using Python.
+[View Project](./security-log-analyzer)
+
+A Python-based security monitoring tool that analyzes
+simulated authentication logs and detects repeated
+failed login attempts.
+
+- Counts successful and failed authentication events.
+- Identifies suspicious IP addresses using alert thresholds.
+- Includes automated testing and technical documentation.
+- Demonstrates foundational SOC Analyst skills.
+
+**Technologies:** Python, Linux, Git, GitHub, unittest
+
+**Status:** Completed and tested.
+
 
 Identify suspicious login activity and generate security summaries.
 
