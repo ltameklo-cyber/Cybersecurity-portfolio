@@ -46,11 +46,29 @@ failed login attempts.
 
 Identify suspicious login activity and generate security summaries.
 
-2. Linux Security Audit
 
-Develop a Bash script to review selected Linux security settings.
+### 2. Linux Security Audit — Completed
 
-Generate reports with findings and recommendations.
+[View Project](./linux-security-audit)
+
+A Bash-based security auditing tool designed to
+review Linux security configurations and identify
+areas requiring further investigation.
+
+- Performs seven Linux security configuration checks.
+- Reviews firewall, SSH, and SELinux status.
+- Investigates listening network services.
+- Reviews sensitive file permissions.
+- Documents security findings and recommendations.
+- Includes nine automated validation checks.
+- Protects sensitive audit data from public exposure.
+
+**Technologies:** Bash, Fedora Linux, VMware, Git, GitHub
+
+**Test Results:** 9 out of 9 validation checks passed.
+
+**Status:** Completed and tested.
+
 
 3. SOC Investigation Practice
 
